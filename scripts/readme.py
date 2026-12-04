@@ -96,7 +96,7 @@ Offen für Gespräche über Rollen in Embedded, Networking und angewandter KI in
 
 {pic("div-now", "Now")}
 
-{pic("now3d", "Now: studying an M.Sc. with a thesis on cross-lingual RAG; learning a structured AI-engineering path; building a measurable RAG system over my own documents")}
+{pic("now3d", "Now: studying an M.Sc. with a thesis on cross-lingual RAG; learning by building (learn, build, measure); building a measurable RAG system over my own documents")}
 
 {pic("div-homelab", "Homelab")}
 

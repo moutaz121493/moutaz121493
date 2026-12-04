@@ -168,13 +168,13 @@ def defs(svg):
 
 
 NOW = [("STUDYING", "M.Sc. Web Technologies: thesis on cross-lingual RAG (Arabic ↔ German).", "ai", ill_book),
-       ("LEARNING", "Structured AI-engineering path: IBM AI Engineering, then Google Cloud ML Engineer.", "accent", ill_ring),
+       ("LEARNING", "Learn → build → measure: every concept I study gets built on my Pi and counts only after an eval.", "accent", ill_ring),
        ("BUILDING", "A measurable RAG system over my own documents, with an evaluation set and experiments.", "live", ill_blocks)]
 
 
 def now(t):
     W, H = 1280, 250
-    svg = Svg(W, H, "Now: studying an M.Sc. with a thesis on cross-lingual RAG; learning a structured AI-engineering path; "
+    svg = Svg(W, H, "Now: studying an M.Sc. with a thesis on cross-lingual RAG; learning by building (learn, build, measure); "
                     "building a measurable RAG system over my own documents", t)
     defs(svg)
     cw, gap = 396, 22
@@ -281,7 +281,7 @@ def main():
 def now_m(t):
     W, th, gap = 640, 196, 22
     H = 8 + 3 * th + 2 * gap + 22
-    svg = Svg(W, H, "Now: studying an M.Sc. with a thesis on cross-lingual RAG; learning a structured AI-engineering path; "
+    svg = Svg(W, H, "Now: studying an M.Sc. with a thesis on cross-lingual RAG; learning by building (learn, build, measure); "
                     "building a measurable RAG system over my own documents", t)
     defs(svg)
     for i, (k, v, col, ill) in enumerate(NOW):
